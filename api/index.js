@@ -35,7 +35,7 @@ export default async function handler(req, res) {
     2: [
       'https://chat.whatsapp.com/Ik02IwkQfbWDP51KNx4ETJ', // 903
       'https://chat.whatsapp.com/HPyc0ZEC9l1Ho5xzDiUv9V', // 904
-      'https://chat.whatsapp.com/CrjTcnJYLfYDyxlqrc8TAl', // 905
+      'https://chat.whatsapp.com/KvhXBKN0cemKOGGFcFjYio', // 905
     ],
     3: [
       'https://chat.whatsapp.com/ISS4kYanwkd4JIqs8uGxKq', // 906
