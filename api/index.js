@@ -29,13 +29,12 @@ export default async function handler(req, res) {
 
   const linksPorDia = {
     1: [
-      'https://chat.whatsapp.com/Gpc5Tnrv35h414dHA36VFc', // 901
       'https://chat.whatsapp.com/I9Xkg1eB3756lJUXOFuSRx', // 902
+      'https://chat.whatsapp.com/KvhXBKN0cemKOGGFcFjYio', // 905
     ],
     2: [
       'https://chat.whatsapp.com/Ik02IwkQfbWDP51KNx4ETJ', // 903
       'https://chat.whatsapp.com/HPyc0ZEC9l1Ho5xzDiUv9V', // 904
-      'https://chat.whatsapp.com/KvhXBKN0cemKOGGFcFjYio', // 905
     ],
     3: [
       'https://chat.whatsapp.com/ISS4kYanwkd4JIqs8uGxKq', // 906
